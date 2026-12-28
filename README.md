@@ -7,6 +7,12 @@
 
 **[▶ 直接玩](https://ascentek.info/game/desert-raider/)**　電腦、手機都能開，不用下載。遊戲文字目前只有繁體中文。
 
+## 宣傳影片
+
+https://github.com/user-attachments/assets/5efca642-3cd0-4349-8b30-c9d1d52eff1a
+
+配樂：ACE AI Music（AI 生成）
+
 ## 遊戲畫面
 
 ![主選單](docs/images/title.jpg)
