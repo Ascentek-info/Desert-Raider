@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Desert Raider</title>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<div id="stage"></div>
+<div id="pad"><div id="ring"><i id="knob"></i></div></div>
+<div id="hud">
+  <div id="zone"></div>
+  <div id="help"><b>DESERT RAIDER</b><br><kbd>A</kbd><kbd>D</kbd> 轉向　<kbd>W</kbd> 躍起／浮出　<kbd>S</kbd> 潛沙<br><kbd>C</kbd> 視角　<kbd>V</kbd> 換蟲　<kbd>N</kbd> 聲音　<kbd>H</kbd> 隱藏文字<br><kbd>R</kbd> 再來一局　<kbd>T</kbd> 重看教學　<a href="index.html"><kbd>M</kbd> 回到主頁</a></div>
+  <div id="rank"></div>
+  <div id="hp"></div>
+  <canvas id="map"></canvas>
+  <div id="toast" role="status"></div>
+  <div id="bar"><span id="label"></span><div><i id="fill"></i></div></div>
+  <div id="tutor"></div>
+</div>
+<div id="tools"><button type="button" data-do="menu">選單</button><button type="button" data-do="view">視角</button></div>
+<div id="acts"><button type="button" id="t-down">潛沙</button><button type="button" id="t-up">躍起</button></div>
+<div id="end"><h1 id="endTitle"></h1><p id="endSub"></p><p class="kb"><kbd>R</kbd> 再來一局　<kbd>V</kbd> 換一條蟲　<kbd>M</kbd> 回到主頁</p><div class="tc row"><button type="button" data-do="restart">再來一局</button><button type="button" data-do="pick">換一條蟲</button><button type="button" data-do="home">回到主頁</button></div></div>
+<div id="menu"><div><button type="button" class="main" data-do="close">繼續</button><button type="button" data-do="restart">再來一局</button><button type="button" data-do="pick">換一條蟲</button><button type="button" data-do="lesson">重看教學</button><button type="button" data-do="sound">聲音：開</button><button type="button" class="full" data-do="full">全螢幕</button><button type="button" data-do="home">回到主頁</button></div></div>
+<div id="pick"></div>
+<div id="load">沙海正在成形</div>
+<script src="lib/three.min.js"></script>
+<script src="src/logic.js"></script>
+<script src="src/gl.js"></script>
+<script src="src/sand.js"></script>
+<script src="src/worm.js"></script>
+<script src="src/rider.js"></script>
+<script src="src/fauna.js"></script>
+<script src="src/fx.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/touch.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>

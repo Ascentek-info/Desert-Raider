@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Desert Raider</title>
+<meta name="description" content="騎上沙蟲，在沙海裡對決。瀏覽器直接玩，不用下載。">
+<link rel="canonical" href="https://ascentek.info/game/desert-raider/">
+<link rel="icon" type="image/jpeg" href="assets/worm0.jpg">
+<meta name="theme-color" content="#1a0e06">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Desert Raider">
+<meta property="og:description" content="騎上沙蟲，在沙海裡對決。手機、電腦的瀏覽器直接玩，不用下載。">
+<meta property="og:url" content="https://ascentek.info/game/desert-raider/">
+<meta property="og:image" content="https://ascentek.info/game/desert-raider/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#1a0e06;color:#ffe9c8;font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif}
+main{position:relative;min-height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(24px,5vw,72px);overflow:hidden}
+.bg,iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;object-position:60% 50%}
+iframe{opacity:0;transition:opacity 1.6s;pointer-events:none}iframe.on{opacity:1}
+main::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(22,10,3,.82) 92%),linear-gradient(75deg,rgba(22,10,3,.62),transparent 55%)}
+section{position:relative;z-index:1}
+h1{margin:0;font:900 clamp(52px,10.5vw,168px)/.86 "Arial Black","Noto Sans TC",Impact,sans-serif;letter-spacing:-.035em;color:#ffe3b8;text-shadow:0 6px 40px rgba(60,22,0,.55)}
+.sub{margin:22px 0 26px;font-size:clamp(17px,1.6vw,23px);max-width:34em;line-height:1.7;text-wrap:balance;text-shadow:0 1px 8px #1a0e06}
+nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+a.btn{padding:15px 34px;border-radius:10px;text-decoration:none;font-size:18px;color:#ffe9c8;border:1px solid rgba(255,227,184,.5);background:rgba(26,14,6,.45)}
+a.btn.main{background:#e2521f;border-color:#e2521f;color:#fff;font-weight:700;font-size:21px;padding:14px 46px}
+a.btn:hover{background:rgba(255,227,184,.2)}a.btn.main:hover{background:#ff6d36}
+a:focus-visible,summary:focus-visible{outline:3px solid #ffd36b;outline-offset:3px}
+details{margin-top:22px;font-size:15px;line-height:2}summary{cursor:pointer;color:#ffd36b;width:max-content}
+details p{margin:8px 0;max-width:46em}
+kbd{display:inline-block;min-width:24px;padding:0 6px;margin-right:3px;border:1px solid rgba(255,227,184,.5);border-radius:4px;font:inherit;font-size:13px;line-height:1.6;text-align:center}
+.tc{display:none}@media (pointer:coarse){.tc{display:block}.kb{display:none}}
+#more{position:absolute;z-index:2;left:clamp(24px,5vw,72px);top:20px;color:#ffe9c8;text-decoration:none;font-size:15px;padding:8px 0;text-shadow:0 1px 6px #1a0e06}#more:hover{color:#ffd36b}
+@media (max-height:480px){main{padding:20px max(28px,env(safe-area-inset-left))}h1{font-size:62px}.sub{margin:12px 0 14px;font-size:16px;line-height:1.55}a.btn{padding:10px 24px;font-size:16px}a.btn.main{padding:9px 34px;font-size:18px}section>p.tc{margin:10px 0 0;font-size:14px}details{margin-top:6px;font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+  <a id="more" href="../" hidden>← 更多遊戲</a>
+  <img class="bg" src="assets/hero.jpg" alt="">
+  <section>
+    <h1>DESERT<br>RAIDER</h1>
+    <p class="sub">騎上沙蟲，撞向對手的側腹，咬下一截長成自己的。先長到 14 截的，就是沙王。</p>
+    <nav><a class="btn main" href="game.html?pick">開始遊戲</a><a class="btn" id="lesson" href="game.html">新手教學</a></nav>
+    <p class="tc">手機橫著拿：左手滑動轉向，右手按躍起、潛沙。</p>
+    <details><summary>玩法與操作</summary>
+      <p class="tc">左半邊按住滑動：轉向。右邊按鈕：躍起、潛沙（在沙裡時變成浮出）。右上角：換視角、選單。</p>
+      <p class="kb"><kbd>A</kbd><kbd>D</kbd>轉向　<kbd>W</kbd>躍起／浮出　<kbd>S</kbd>潛沙　<kbd>C</kbd>換視角　<kbd>V</kbd>換蟲　<kbd>N</kbd>聲音　<kbd>H</kbd>隱藏文字　<kbd>R</kbd>再來一局　<kbd>M</kbd>回到主頁</p>
+      <p>用蟲頭撞對手蟲身的側面，咬下一截；吃沙漠裡的動物也能長一截。剩 3 截時再被咬就倒下。外圍是暴風雪，碰到會被彈回來，圈子每分鐘收攏一次。</p></details>
+  </section>
+</main>
+<script>
+if (/\/game\/desert-raider\//.test(location.pathname)) document.getElementById('more').hidden = false; // 放在官網上才有遊戲列表可以回
+document.getElementById('lesson').onclick = () => { try { localStorage.removeItem('desertRaiderOpus.lesson'); } catch (e) {} };
+// 背景是真的遊戲在跑；手機、窄螢幕、要求減少動態的人只看靜態圖
+if (matchMedia('(pointer:fine) and (min-width:700px) and (prefers-reduced-motion:no-preference)').matches) {
+  const f = document.createElement('iframe'); f.src = 'game.html?attract'; f.tabIndex = -1; f.title = '遊戲實況背景'; f.setAttribute('aria-hidden', 'true');
+  addEventListener('message', e => { if (e.source === f.contentWindow && e.data === 'attract-ready') f.classList.add('on'); }); document.querySelector('.bg').after(f);
+}
+</script>
+</body>
+</html>
